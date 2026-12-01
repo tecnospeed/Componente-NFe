@@ -1,4 +1,10 @@
-﻿## [15.1.0.57]
+﻿## [15.1.0.58]
+
+Correcoes
+
+* [ODSML-38082](http://odoo.tecnospeed.local/odoo/project/40/tasks/38082) - DANFE RetratoRTC e PaisagemRTC: o codigo de barras de contingencia (FS/FS-DA) nao fica mais sobreposto ao texto "Consulta de autenticidade" no RetratoRTC, e o bloco de dados do veiculo novo nos itens ficou mais compacto.
+
+## [15.1.0.57]
 
 ## Novidades
 
@@ -3308,6 +3314,7 @@ Obs: A versão 4.6.1.X, 4.6.2.X, 4.6.3.X do componente foi liberado para uso int
     - O spNFeDPEC, assim como o spdNFeX e spdNFeSCANX, possui propriedade de Servidores
        de Homologação e Produção.
       Para Ambiente de homologação enviamos o arquivo "nfeServidoresHomDPEC.ini".
+
 
 
 
