@@ -1,4 +1,13 @@
-﻿## [15.1.0.58]
+﻿## [15.1.0.64]
+
+**Correções**
+
+* [ODSML-37978](http://odoo.tecnospeed.local/odoo/project/40/tasks/37978) - Corrigido o AssinarNota para manter o QR Code (infNFeSupl) ja informado no XML, inclusive em lote, e para gerar o QR Code em notas do PR com tpImp=6.
+* [ODSML-38191](http://odoo.tecnospeed.local/odoo/project/40/tasks/38191) - DANFE retrato e RetratoRTC (vm60): o código de barras de contingência (FS/FS-DA) passa a ficar sempre dentro do quadro, e a frase de consulta de autenticidade não é mais impressa atrás dele.
+* [ODSML-38223](http://odoo.tecnospeed.local/odoo/project/40/tasks/38223) - DANFE RetratoRTC e PaisagemRTC: textos em preto e fonte dos itens aumentada de 4 para 5 pt para melhorar a legibilidade na impressão.
+* [ODSML-38257](http://odoo.tecnospeed.local/odoo/project/40/tasks/38257) - Corrigidas as URLs do QR Code e da consulta por chave da NF-e com DANFE Simplificado Tipo 2 (tpImp=6) em SP: a contingência off-line (tpEmis=9) passa a usar as URLs da NFC-e, evitando a rejeição 395.
+
+## [15.1.0.58]
 
 Correcoes
 
@@ -3314,6 +3323,7 @@ Obs: A versão 4.6.1.X, 4.6.2.X, 4.6.3.X do componente foi liberado para uso int
     - O spNFeDPEC, assim como o spdNFeX e spdNFeSCANX, possui propriedade de Servidores
        de Homologação e Produção.
       Para Ambiente de homologação enviamos o arquivo "nfeServidoresHomDPEC.ini".
+
 
 
 
