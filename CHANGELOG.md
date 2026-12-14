@@ -1,4 +1,10 @@
-﻿## [15.1.0.64]
+﻿## [15.1.0.65]
+
+* Novidades
+
+* [ODSML-38611](http://odoo.tecnospeed.local/odoo/project/40/tasks/38611) - Compatibilizando com à Nota Técnica [2025.002 versão 1.60](https://blog.tecnospeed.com.br/nota-tecnica-reforma-tributaria-nfe-nfce/)
+
+## [15.1.0.64]
 
 **Correções**
 
@@ -3323,6 +3329,7 @@ Obs: A versão 4.6.1.X, 4.6.2.X, 4.6.3.X do componente foi liberado para uso int
     - O spNFeDPEC, assim como o spdNFeX e spdNFeSCANX, possui propriedade de Servidores
        de Homologação e Produção.
       Para Ambiente de homologação enviamos o arquivo "nfeServidoresHomDPEC.ini".
+
 
 
 
